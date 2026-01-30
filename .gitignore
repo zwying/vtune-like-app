@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.dist-info/
+build/
+*.bak
+.DS_Store
